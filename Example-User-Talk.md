@@ -26,7 +26,8 @@
 
       <format>text/x-wiki</format>
 
-      <text xml:space="preserve">I often post anonymously on Wikipedia. As far as I know, Wikipedia neither formally nor informally discourages anonymity. I'm sure I've been responsible for my share of drivel, and (I hope) for my share of insight.
+      <text xml:space="preserve">
+I often post anonymously on Wikipedia. As far as I know, Wikipedia neither formally nor informally discourages anonymity. I'm sure I've been responsible for my share of drivel, and (I hope) for my share of insight.
 
 
 

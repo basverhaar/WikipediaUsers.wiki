@@ -1,4 +1,4 @@
-<a href=https://en.wikipedia.org/wiki/User_talk:AnonymousCoward>Link</a>
+<a href=https://en.wikipedia.org/wiki/User_talk:AnonymousCoward>Geparsede page (user is AnonymousCoward)</a>
 
 <ns>3</ns>
 

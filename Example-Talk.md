@@ -1,3 +1,5 @@
+<a href="https://en.wikipedia.org/wiki/Talk:Atlas_Shrugged">Talk page van "Atlas Shrugged"</a>
+
 <ns>1</ns>
 
     <id>354</id>
@@ -26,7 +28,8 @@
 
       <format>text/x-wiki</format>
 
-      <text xml:space="preserve">{{Talk header}}
+      <text xml:space="preserve">
+{{Talk header}}
 
 {{Article history|action1=GAR
 
